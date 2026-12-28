@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-cairo), "Segoe UI", Tahoma, system-ui, sans-serif;
+  --color-navy-950: #050b24;
+  --color-navy-900: #0a1640;
+  --color-navy-800: #0f2263;
+  --color-navy-700: #173180;
+  --color-navy-100: #e6ebf8;
+  --color-navy-50: #f3f6fc;
+  --color-gold-300: #f6d77a;
+  --color-gold-400: #f2c14e;
+  --color-gold-500: #d9a627;
+  --color-gold-600: #b8871a;
+  --color-brand-red: #d4202f;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-navy-50);
+  color: #0f172a;
+  font-family: var(--font-sans);
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-bold transition active:scale-[0.98] cursor-pointer;
+  }
+  .btn-gold {
+    @apply bg-gold-400 text-navy-950 hover:bg-gold-300;
+  }
+  .btn-navy {
+    @apply bg-navy-900 text-white hover:bg-navy-700;
+  }
+  .btn-wa {
+    @apply bg-[#25D366] text-white hover:bg-[#1ebe5a];
+  }
+  .btn-outline {
+    @apply border border-navy-900/20 bg-white text-navy-900 hover:border-navy-900 hover:bg-navy-50;
+  }
+  .container-x {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+  .section-title {
+    @apply text-2xl font-extrabold text-navy-900 sm:text-3xl;
+  }
+}
